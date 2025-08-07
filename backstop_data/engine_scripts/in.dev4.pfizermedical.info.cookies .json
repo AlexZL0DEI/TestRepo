@@ -1,0 +1,74 @@
+[
+  {
+    "name": "s_pers",
+    "value": "%20s_fid%3D4A5B8C766733DFDF-3214E604ED7BDE09%7C1774426968259%3B",
+    "domain": ".pfizermedical.info",
+    "path": "/",
+    "expires": 1774426968,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "CF_Authorization",
+    "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImRhODAxMWU4OWNhOTdlODVlM2IyYjY5NTE4NzQ2OGM1MjA2MzBmYmQ1YzQxYmNmMTM5OWE0NjA1NTc4M2IwNTIifQ.eyJhdWQiOlsiYzk4Y2Y4MTM3NjFmNDU5M2I0ZTVkYjgxMDI4YmExZTIwNDU1NjVjMzdmYWRhMmJmM2QyNzZjZDg4NzAxNzVmMCJdLCJlbWFpbCI6IkFsZXhhbmRyLkJhbGFiYW5vdkBwZml6ZXIuY29tIiwiZXhwIjoxNjIzMTQwNjAxLCJpYXQiOjE2MjMwNTQyMDEsIm5iZiI6MTYyMzA1NDIwMSwiaXNzIjoiaHR0cHM6Ly9wZml6ZXIuY2xvdWRmbGFyZWFjY2Vzcy5jb20iLCJ0eXBlIjoiYXBwIiwiaWRlbnRpdHlfbm9uY2UiOiIxenJPSVNncnZrMlZxcjlFIiwic3ViIjoiM2M4Y2FmYmMtNDFmNy00MTI3LTk4NTQtZWEzN2UyYjU4YTQwIiwiY3VzdG9tIjp7IkVtYWlsIjoiQWxleGFuZHIuQmFsYWJhbm92QHBmaXplci5jb20iLCJOVElEIjoiIiwiRmlyc3ROYW1lIjoiQWxleGFuZHIiLCJMYXN0TmFtZSI6IkJhbGFiYW5vdiJ9LCJjb3VudHJ5IjoiTUQifQ.gbvB-wx2F2GKw9ez5PclWkCPorC0ufmLL4qefMATZB4oQNn0GKl1f2BiFTCjha9dtohsrgr3oG4Den9EFVoxtvQJleWhvEanSN-TZMP4GLAzknWckZ2KAdvlAu09Q_Iqkq6oBZFvWKqB6zwQVY8gnU35ajb51k5k1pXJwEqNL9R1hyfGwezUu1QAQIWPXp_GbN7Ya2pG959huxiMgV59CdOKolrea-1oMzXZziT6Jg3xHw1OQiRpoKAFa97yXv6aVoIhSdi2s3Z2g6ceBtyK3I721VnmwmFeiKfUoZ7RU3OkcHO4p6_vzSe8E8HGnvOMKLn2GEe9tKqqsEytJBQfGA",
+    "domain": "in.dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1623140603.79954,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "has_js",
+    "value": "1",
+    "domain": "in.dev4.pfizermedical.info",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "janrainSSO_session",
+    "value": "session",
+    "domain": "in.dev4.pfizermedical.info",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "s_ppn",
+    "value": "Search%20Medical%20Information",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1623056791,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "s_pers",
+    "value": "%20s_fid%3D4A5B8C766733DFDF-3214E604ED7BDE09%7C1780821391573%3B",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1780821391,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "s_nr",
+    "value": "1623054991591-Repeat",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1625646991,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "s_sess",
+    "value": "%20s_plt%3D1.27%3B%20s_pltp%3DSearch%2520Medical%2520Information%3B%20s_tp%3D1197%3B%20s_ppv%3DSearch%252520Medical%252520Information%252C84%252C84%252C1004%3B%20s_cc%3Dtrue%3B",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  }
+]

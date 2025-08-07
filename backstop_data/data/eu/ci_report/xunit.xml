@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="BackstopJS" tests="19" failures="19" errors="19" skipped="0">
+    <testcase classname="document" name=" ›› at_de-at">
+      <failure message="Design deviation ›› at_de-at (document) component"/>
+      <error message="Design deviation ›› at_de-at (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› be_fr-be">
+      <failure message="Design deviation ›› be_fr-be (document) component"/>
+      <error message="Design deviation ›› be_fr-be (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› be_nl-be">
+      <failure message="Design deviation ›› be_nl-be (document) component"/>
+      <error message="Design deviation ›› be_nl-be (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› ch_de-ch">
+      <failure message="Design deviation ›› ch_de-ch (document) component"/>
+      <error message="Design deviation ›› ch_de-ch (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› ch_fr-ch">
+      <failure message="Design deviation ›› ch_fr-ch (document) component"/>
+      <error message="Design deviation ›› ch_fr-ch (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› de_de-de">
+      <failure message="Design deviation ›› de_de-de (document) component"/>
+      <error message="Design deviation ›› de_de-de (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› dk_en-dk">
+      <failure message="Design deviation ›› dk_en-dk (document) component"/>
+      <error message="Design deviation ›› dk_en-dk (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› es_es-es">
+      <failure message="Design deviation ›› es_es-es (document) component"/>
+      <error message="Design deviation ›› es_es-es (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› fi_en-fi">
+      <failure message="Design deviation ›› fi_en-fi (document) component"/>
+      <error message="Design deviation ›› fi_en-fi (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› gr_el-gr">
+      <failure message="Design deviation ›› gr_el-gr (document) component"/>
+      <error message="Design deviation ›› gr_el-gr (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› ie_en-ie">
+      <failure message="Design deviation ›› ie_en-ie (document) component"/>
+      <error message="Design deviation ›› ie_en-ie (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› it_it-it">
+      <failure message="Design deviation ›› it_it-it (document) component"/>
+      <error message="Design deviation ›› it_it-it (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› nl_nl-nl">
+      <failure message="Design deviation ›› nl_nl-nl (document) component"/>
+      <error message="Design deviation ›› nl_nl-nl (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› no_en-no">
+      <failure message="Design deviation ›› no_en-no (document) component"/>
+      <error message="Design deviation ›› no_en-no (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› pt_pt-pt">
+      <failure message="Design deviation ›› pt_pt-pt (document) component"/>
+      <error message="Design deviation ›› pt_pt-pt (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› se_en-se">
+      <failure message="Design deviation ›› se_en-se (document) component"/>
+      <error message="Design deviation ›› se_en-se (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› uk_en-gb">
+      <failure message="Design deviation ›› uk_en-gb (document) component"/>
+      <error message="Design deviation ›› uk_en-gb (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› fr_en-fr">
+      <failure message="Design deviation ›› fr_en-fr (document) component"/>
+      <error message="Design deviation ›› fr_en-fr (document) component"/>
+    </testcase>
+    <testcase classname="document" name=" ›› fr_fr-fr">
+      <failure message="Design deviation ›› fr_fr-fr (document) component"/>
+      <error message="Design deviation ›› fr_fr-fr (document) component"/>
+    </testcase>
+  </testsuite>
+</testsuites>

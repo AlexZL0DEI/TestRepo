@@ -1,0 +1,63 @@
+[
+  {
+    "name": "s_cc",
+    "value": "true",
+    "domain": ".pfizermedicalinformationafrica.com",
+    "path": "/",
+    "expires": -1,
+    "size": 8,
+    "httpOnly": false,
+    "secure": false,
+    "session": true,
+    "sameParty": false
+  },
+  {
+    "name": "has_js",
+    "value": "1",
+    "domain": "www.pfizermedicalinformationafrica.com",
+    "path": "/",
+    "expires": -1,
+    "size": 7,
+    "httpOnly": false,
+    "secure": false,
+    "session": true,
+    "sameParty": false
+  },
+  {
+    "name": "__cfruid",
+    "value": "74d5d755a4c7b98fefef264eb2d832c4f554f1d3-1621607647",
+    "domain": ".pfizermedicalinformationafrica.com",
+    "path": "/",
+    "expires": -1,
+    "size": 59,
+    "httpOnly": true,
+    "secure": true,
+    "session": true,
+    "sameSite": "None",
+    "sameParty": false
+  },
+  {
+    "name": "s_sq",
+    "value": "%5B%5BB%5D%5D",
+    "domain": ".pfizermedicalinformationafrica.com",
+    "path": "/",
+    "expires": -1,
+    "size": 17,
+    "httpOnly": false,
+    "secure": false,
+    "session": true,
+    "sameParty": false
+  },
+  {
+    "name": "visitor_status",
+    "value": "repeat",
+    "domain": "www.pfizermedicalinformationafrica.com",
+    "path": "/fr-afme",
+    "expires": 1653143648,
+    "size": 20,
+    "httpOnly": false,
+    "secure": false,
+    "session": false,
+    "sameParty": false
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "_evidon_consent_cookie",
+    "value": "{\"consent_date\":\"2021-12-10T11:31:53.021Z\",\"consent_type\":1}",
+    "domain": "es.dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1673350313,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_one_MjY5MDAy",
+    "value": "9b89228a-7907-6383-5840-97ce623649e8",
+    "domain": ".pfizermedical.info",
+    "path": "/",
+    "expires": 1705418831,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "s_sq",
+    "value": "%5B%5BB%5D%5D",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "s_pers",
+    "value": "%20s_fid%3D248CF19DE415FC71-0516558C355910B5%7C1801053274182%3B",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1801053274,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "s_nr",
+    "value": "1643286874202-Repeat",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": 1645878874,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "s_sess",
+    "value": "%20pfgttcform%3D%3B%20s_plt%3D3.18%3B%20s_pltp%3DSearch%2520Medical%2520Information%3B%20s_cc%3Dtrue%3B%20s_tp%3D1493%3B%20s_ppv%3DSearch%252520Medical%252520Information%252C44%252C44%252C664%3B",
+    "domain": ".dev4.pfizermedical.info",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true
+  }
+]

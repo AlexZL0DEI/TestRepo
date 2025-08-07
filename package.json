@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "backstopjs": "^5.0.6",
+    "underscore": "^1.11.0"
+  }
+}
